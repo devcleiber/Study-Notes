@@ -1,37 +1,39 @@
-# 📚 Study Notes
+<div align="center">
 
-> A collection of technical notes from my learning journey in Java and SQL.
+<h1>Study Notes</h1>
 
-> Uma coleção de anotações técnicas da minha jornada de estudos em Java e SQL.
+<p><strong>Technical notes for my back-end development journey.</strong><br/>
+A collection of Java and SQL concepts, examples, and study references.</p>
 
----
+<img src="https://img.shields.io/badge/Java-18181f?style=for-the-badge&logo=openjdk&logoColor=fb7185" alt="Java"/>
+<img src="https://img.shields.io/badge/MySQL-18181f?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Markdown-9f1239?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown"/>
 
-## 🔥 About | Sobre
+</div>
 
-### 🇺🇸 English
+<br/>
 
-This repository brings together my study notes, explanations and code examples. I use it to review concepts, organize what I learn and build a foundation for backend development.
+<h2 align="center">01 — About the repository</h2>
 
-### 🇧🇷 Português
+<p align="center">
+Study Notes brings together the notes I write while studying Java and relational databases.
+Each document explains concepts with short examples and serves as a reference for future review.
+</p>
 
-Este repositório reúne minhas anotações de estudo, explicações e exemplos de código. Eu o utilizo para revisar conceitos, organizar o aprendizado e construir uma base para o desenvolvimento backend.
+<br/>
 
----
+<h2 align="center">02 — Study notes</h2>
 
-## 📖 Study Notes | Anotações
+| Notes                                       | Topics                                                                        |
+| ------------------------------------------- | ----------------------------------------------------------------------------- |
+| [Java Core](JAVA/JavaCore-StudyNotes.md)    | Java 21 fundamentals, types, operators, input, conditionals, loops and arrays |
+| [SQL with MySQL](MYSQL/MYSQL-StudyNotes.md) | MySQL 8.x modeling, data manipulation, queries, transactions and optimization |
 
-| Technology / Tecnologia | Notes / Anotações | Topics / Tópicos |
-| --- | --- | --- |
-| 🔴 Java | [Java Core](JAVA/JavaCore-StudyNotes.md) | Syntax, types, operators, control flow and arrays |
-| 🐬 MySQL | [SQL with MySQL](MYSQL/MYSQL-StudyNotes.md) | Modeling, queries, transactions and optimization |
+The notes are written in English.
 
-The technical notes are currently written in English.
+<br/>
 
-As anotações técnicas estão atualmente em inglês.
-
----
-
-## 📂 Repository Structure | Estrutura do Repositório
+<h2 align="center">03 — Repository structure</h2>
 
 ```text
 Study-Notes/
@@ -42,36 +44,33 @@ Study-Notes/
 └── README.md
 ```
 
----
+<br/>
 
-## 🛠️ Technologies | Tecnologias
+<h2 align="center">04 — Technologies and concepts</h2>
 
-* **Java 21**
-* **MySQL 8.x**
-* **SQL**
-* **Markdown**
-* **Git & GitHub**
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,mysql,git,github&theme=dark&perline=4" alt="Java, MySQL, Git and GitHub"/>
+</p>
 
----
+<p align="center">
+<sub>Core Java · SQL · Relational modeling · Markdown · Git</sub>
+</p>
 
-## 🎯 Goals | Objetivos
+<br/>
 
-### 🇺🇸 English
+<h2 align="center">05 — How to use these notes</h2>
 
-* Strengthen my understanding of Java and relational databases.
-* Keep a practical reference for reviewing concepts and examples.
-* Expand these notes as I progress toward backend development.
+<p>Open a document from the study notes table and read its sections in order. Try the examples in a local Java or MySQL environment as you review each concept.</p>
 
-### 🇧🇷 Português
+<br/>
 
-* Fortalecer meus conhecimentos de Java e bancos de dados relacionais.
-* Manter uma referência prática para revisar conceitos e exemplos.
-* Ampliar estas anotações conforme avanço nos estudos de backend.
+<h2 align="center">06 — Study goals</h2>
 
----
+<p align="center">
+Build a strong foundation in Java and SQL, keep useful examples in one place,
+and expand the notes as I progress toward back-end development.
+</p>
 
-## 🌱 Progress | Progresso
-
-🇺🇸 This repository evolves as I study and practice new topics.
-
-🇧🇷 Este repositório evolui conforme estudo e pratico novos tópicos.
+<p align="center">
+<a href="https://github.com/devcleiber">GitHub — Cleiber Dorneles</a>
+</p>
