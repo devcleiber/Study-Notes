@@ -19,8 +19,8 @@
 <a href="#why-oop">Why OOP</a> · <a href="#classes-and-objects">Classes and objects</a> · <a href="#cohesion">Cohesion</a><br/>
 <a href="#references">References</a> · <a href="#methods">Methods</a> · <a href="#encapsulation">Encapsulation</a><br/>
 <a href="#overloading">Overloading</a> · <a href="#constructors">Constructors</a> · <a href="#initialization-blocks">Initialization blocks</a> · <a href="#static">static</a><br/>
-<a href="#validation">Validation</a> · <a href="#associations">Associations</a> · <a href="#inheritance">Inheritance</a><br/>
-<a href="#final">final</a> · <a href="#enums">Enums</a> · <a href="#abstract-classes">Abstract classes</a><br/>
+<a href="#validation">Validation</a> · <a href="#associations">Associations</a> · <a href="#arraylist">ArrayList</a><br/>
+<a href="#inheritance">Inheritance</a> · <a href="#final">final</a> · <a href="#enums">Enums</a> · <a href="#abstract-classes">Abstract classes</a><br/>
 <a href="#interfaces">Interfaces</a> · <a href="#polymorphism">Polymorphism</a> · <a href="#glossary">Glossary</a>
 </p>
 
@@ -380,6 +380,64 @@ school.students[0] = student;     // school side
  
 Cardinality answers "how many". Direction answers "who knows whom".
  
+## ArrayList
+
+An **ArrayList** is a resizable list from `java.util`. An array has a fixed length after creation. An `ArrayList` starts empty and grows as elements are added. It keeps insertion order, allows duplicates and uses indexes that start at zero.
+
+`List<Student>` declares what the list holds. `new ArrayList<>()` creates the list. The angle brackets specify the element type. For primitive values, use wrapper types such as `Integer` for `int`.
+
+### Common operations
+
+| Method | What it does |
+|---|---|
+| `add(value)` | Appends an element |
+| `get(index)` | Reads an element |
+| `set(index, value)` | Replaces an existing element |
+| `remove(index)` | Removes an element and shifts the following elements left |
+| `remove(value)` | Removes the first matching element, if present |
+| `size()` | Returns the number of elements |
+| `isEmpty()` | Checks whether the list is empty |
+
+Use indexes from `0` to `size() - 1` with `get`, `set` and `remove(index)`. An index outside that range throws `IndexOutOfBoundsException`. In a `List<Integer>`, `remove(1)` removes the element at index 1. Use `remove(Integer.valueOf(1))` to remove the value 1.
+
+### One school, many students
+
+The school can keep its students in a list when the number of students is unknown in advance.
+
+```java
+import java.util.ArrayList;
+import java.util.List;
+
+class SchoolExample {
+    public static void main(String[] args) {
+        School school = new School();
+        school.students.add(new Student("Ana"));
+        school.students.add(new Student("Bruno"));
+
+        System.out.println(school.students.size());       // 2
+        System.out.println(school.students.get(0).name);  // Ana
+
+        for (Student student : school.students) {
+            System.out.println(student.name);
+        }
+    }
+}
+
+class Student {
+    String name;
+
+    Student(String name) {
+        this.name = name;
+    }
+}
+
+class School {
+    List<Student> students = new ArrayList<>();
+}
+```
+
+The list holds references to the `Student` objects. Each call to `add` adds one student to the school.
+
 ## Inheritance
  
 A subclass reuses and specializes a superclass: an **IS-A** relationship, declared with `extends`. A class extends only one class, and every class descends from `Object`. Do not inherit just to reuse code.
