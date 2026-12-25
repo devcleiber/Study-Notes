@@ -6,7 +6,7 @@
 A collection of Java and SQL concepts, examples, and study references.</p>
 
 <img src="https://img.shields.io/badge/Java-18181f?style=for-the-badge&logo=openjdk&logoColor=fb7185" alt="Java"/>
-<img src="https://img.shields.io/badge/MySQL-18181f?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/MySQL-18181f?style=for-the-badge&logo=mysql&logoColor=60a5fa" alt="MySQL"/>
 <img src="https://img.shields.io/badge/Markdown-9f1239?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown"/>
 
 </div>
@@ -24,9 +24,10 @@ Each document explains concepts with short examples and serves as a reference fo
 
 <h2 align="center">02 — Study notes</h2>
 
-| Notes                                       | Topics                                                                        |
-| ------------------------------------------- | ----------------------------------------------------------------------------- |
-| [Java Core](JAVA/JavaCore-StudyNotes.md)    | Java 21 fundamentals, types, operators, input, conditionals, loops and arrays |
+| Notes | Topics |
+| ----- | ------ |
+| [Java Core](JAVA/JavaCore-StudyNotes.md) | Java 21 fundamentals, types, operators, input, conditionals, loops and arrays |
+| [Java OOP](JAVA/JavaOop-Studynotes.md) | Classes, objects, encapsulation, inheritance, interfaces and polymorphism |
 | [SQL with MySQL](MYSQL/MYSQL-StudyNotes.md) | MySQL 8.x modeling, data manipulation, queries, transactions and optimization |
 
 The notes are written in English.
@@ -38,7 +39,8 @@ The notes are written in English.
 ```text
 Study-Notes/
 ├── JAVA/
-│   └── JavaCore-StudyNotes.md
+│   ├── JavaCore-StudyNotes.md
+│   └── JavaOop-Studynotes.md
 ├── MYSQL/
 │   └── MYSQL-StudyNotes.md
 └── README.md

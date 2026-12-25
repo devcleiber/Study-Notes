@@ -1,19 +1,27 @@
-# Java Core
+<div align="center">
 
-Fundamentals of the Java language (Java 21).
+<h1>Java Core</h1>
 
-## Contents
+<p><strong>Fundamentals of the Java language (Java 21).</strong></p>
 
-- [First program](#first-program)
-- [Variables and types](#variables-and-types)
-- [Operators](#operators)
-- [Math](#math)
-- [Scanner](#scanner)
-- [Conditionals](#conditionals)
-- [switch](#switch)
-- [Loops](#loops)
-- [Arrays](#arrays)
-- [Review](#review)
+<img src="https://img.shields.io/badge/Java%2021-18181f?style=for-the-badge&logo=openjdk&logoColor=fb7185" alt="Java 21"/>
+<img src="https://img.shields.io/badge/Core-9f1239?style=for-the-badge" alt="Core"/>
+
+<p><a href="../README.md">Repository home</a> · <a href="JavaOop-Studynotes.md">Java OOP</a></p>
+
+</div>
+
+<br/>
+
+<h2 align="center">Contents</h2>
+
+<p align="center">
+<a href="#first-program">First program</a> · <a href="#variables-and-types">Variables and types</a> · <a href="#operators">Operators</a><br/>
+<a href="#math">Math</a> · <a href="#scanner">Scanner</a> · <a href="#conditionals">Conditionals</a> · <a href="#switch">switch</a><br/>
+<a href="#loops">Loops</a> · <a href="#arrays">Arrays</a> · <a href="#review">Review</a>
+</p>
+
+<br/>
 
 ## First program
 

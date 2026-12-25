@@ -1,11 +1,31 @@
-# Java OOP ![Java](https://img.shields.io/badge/Java-21-orange)
- 
-Object-oriented programming in Java.
- 
-## Contents
- 
-[Why OOP](#why-oop) · [Classes and objects](#classes-and-objects) · [Cohesion](#cohesion) · [References](#references) · [Methods](#methods) · [Encapsulation](#encapsulation) · [Overloading](#overloading) · [Constructors](#constructors) · [Initialization blocks](#initialization-blocks) · [static](#static) · [Validation](#validation) · [Associations](#associations) · [Inheritance](#inheritance) · [final](#final) · [Enums](#enums) · [Abstract classes](#abstract-classes) · [Interfaces](#interfaces) · [Polymorphism](#polymorphism) · [Glossary](#glossary)
- 
+<div align="center">
+
+<h1>Java OOP</h1>
+
+<p><strong>Object-oriented programming in Java.</strong></p>
+
+<img src="https://img.shields.io/badge/Java%2021-18181f?style=for-the-badge&logo=openjdk&logoColor=fb7185" alt="Java 21"/>
+<img src="https://img.shields.io/badge/OOP-9f1239?style=for-the-badge" alt="OOP"/>
+
+<p><a href="../README.md">Repository home</a> · <a href="JavaCore-StudyNotes.md">Java Core</a></p>
+
+</div>
+
+<br/>
+
+<h2 align="center">Contents</h2>
+
+<p align="center">
+<a href="#why-oop">Why OOP</a> · <a href="#classes-and-objects">Classes and objects</a> · <a href="#cohesion">Cohesion</a><br/>
+<a href="#references">References</a> · <a href="#methods">Methods</a> · <a href="#encapsulation">Encapsulation</a><br/>
+<a href="#overloading">Overloading</a> · <a href="#constructors">Constructors</a> · <a href="#initialization-blocks">Initialization blocks</a> · <a href="#static">static</a><br/>
+<a href="#validation">Validation</a> · <a href="#associations">Associations</a> · <a href="#inheritance">Inheritance</a><br/>
+<a href="#final">final</a> · <a href="#enums">Enums</a> · <a href="#abstract-classes">Abstract classes</a><br/>
+<a href="#interfaces">Interfaces</a> · <a href="#polymorphism">Polymorphism</a> · <a href="#glossary">Glossary</a>
+</p>
+
+<br/>
+
 ## Why OOP
  
 In large programs, loose variables and functions are hard to understand and change. OOP groups **data** and **actions** into objects (Product, Student, Account). Writing `class` is not enough: the gain comes from dividing the program into clear responsibilities.
